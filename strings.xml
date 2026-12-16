@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jarvis</string>
+    <string name="accessibility_description">Jarvis को आपके कहने पर बैक, होम, स्क्रॉल, स्क्रीन लॉक/अनलॉक करने और व्हाट्सएप में भेजें बटन दबाने के लिए यह सेवा चाहिए।</string>
+</resources>
